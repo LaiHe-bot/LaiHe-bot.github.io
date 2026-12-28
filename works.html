@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hant" data-static>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; worker-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; blob: data:; media-src &#39;self&#39; blob:; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; base-uri &#39;none&#39;; form-action &#39;self&#39;; object-src &#39;none&#39;; connect-src &#39;self&#39; https://abacus.jasoncameron.dev">
+<title>作品｜賴勝和</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="建築設計師賴勝和的個人網站：關於我、獲獎及證照、作品、聯絡。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="賴勝和">
+<meta property="og:title" content="作品｜賴勝和">
+<meta property="og:description" content="建築設計師賴勝和的個人網站：關於我、獲獎及證照、作品、聯絡。">
+<meta property="og:url" content="https://laihe-bot.github.io/works">
+<meta property="og:image" content="https://laihe-bot.github.io/share.jpg?v=37a8eec1">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f2ee">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="bar top" aria-hidden="true"></div><div class="bar bottom" aria-hidden="true"></div>
+<div class="corner" id="corner"><button id="share" type="button" hidden>分享</button><button id="time" type="button">看傍晚</button></div>
+<a class="brand" href="#home" id="brand" aria-label="回首頁"><span id="blogo"><svg class="logo" viewBox="-4 -4 352 108" aria-hidden="true"><g transform="translate(0 0)"><path class="ink" d="M3 20L47 20M25 4L25 96M9 45L9.0 39.5Q9 34 18.0 34.0L32.0 34.0Q41 34 41.0 43.0L41.0 48.0Q41 57 32.0 57.0L9 57M19 66L5 86M31 66L46 84M66 3L54 17M66 12L76.0 12.0Q85 12 81.5 18.0L78 24M57 42L57.0 36.5Q57 31 66.0 31.0L84.0 31.0Q93 31 93.0 40.0L93.0 70.0Q93 79 84.0 79.0L66.0 79.0Q57 79 57.0 70.0L57 53"/><path class="acc" d="M69 47L82 47M69 63L82 63M67 87L55 97M83 87L95 97"/></g><g transform="translate(122 0)"><path class="ink" d="M4 95L8.0 88.5Q12 82 12.0 73.0L12.0 18.0Q12 9 21.0 9.0L29.0 9.0Q38 9 38.0 18.0L38.0 84.0Q38 93 34.0 93.0L30 93M48 26L94 26M45 43L97 43M71 12L71.0 27.0Q71 36 68.5 43.0L68.5 43.0Q66 50 59.0 55.6L46 66M78 49L97 64M56 71L81.0 71.0Q90 71 90.0 80.0L90.0 85.0Q90 94 84.5 94.0L79 94M71 60L71.0 68.0Q71 76 65.2 82.9L54 96"/><path class="acc" d="M22 34L29 34M22 56L29 56M55 6L60 16M88 6L83 16"/></g><g transform="translate(244 0)"><path class="ink" d="M45 7L9 15M4 35L52 35M28 12L28 96M24 43L5 68M62 44L62.0 37.0Q62 30 71.0 30.0L85.0 30.0Q94 30 94.0 39.0L94.0 73.0Q94 82 85.0 82.0L71.0 82.0Q62 82 62.0 73.0L62 56"/><path class="acc" d="M34 46L50 64"/></g></svg></span><span id="bplain" hidden></span></a>
+
+<p class="oops" id="oops" role="alert" hidden></p>
+<main id="main">
+  <section class="page home" id="p-home">
+    <div class="name"><div class="mark"><h1 tabindex="-1" id="h-home" aria-label="賴勝和"><span id="logo"><svg class="logo" viewBox="-4 -4 108 352" aria-hidden="true"><g transform="translate(0 0)"><path class="ink" d="M3 20L47 20M25 4L25 96M9 45L9.0 39.5Q9 34 18.0 34.0L32.0 34.0Q41 34 41.0 43.0L41.0 48.0Q41 57 32.0 57.0L9 57M19 66L5 86M31 66L46 84M66 3L54 17M66 12L76.0 12.0Q85 12 81.5 18.0L78 24M57 42L57.0 36.5Q57 31 66.0 31.0L84.0 31.0Q93 31 93.0 40.0L93.0 70.0Q93 79 84.0 79.0L66.0 79.0Q57 79 57.0 70.0L57 53"/><path class="acc" d="M69 47L82 47M69 63L82 63M67 87L55 97M83 87L95 97"/></g><g transform="translate(0 122)"><path class="ink" d="M4 95L8.0 88.5Q12 82 12.0 73.0L12.0 18.0Q12 9 21.0 9.0L29.0 9.0Q38 9 38.0 18.0L38.0 84.0Q38 93 34.0 93.0L30 93M48 26L94 26M45 43L97 43M71 12L71.0 27.0Q71 36 68.5 43.0L68.5 43.0Q66 50 59.0 55.6L46 66M78 49L97 64M56 71L81.0 71.0Q90 71 90.0 80.0L90.0 85.0Q90 94 84.5 94.0L79 94M71 60L71.0 68.0Q71 76 65.2 82.9L54 96"/><path class="acc" d="M22 34L29 34M22 56L29 56M55 6L60 16M88 6L83 16"/></g><g transform="translate(0 244)"><path class="ink" d="M45 7L9 15M4 35L52 35M28 12L28 96M24 43L5 68M62 44L62.0 37.0Q62 30 71.0 30.0L85.0 30.0Q94 30 94.0 39.0L94.0 73.0Q94 82 85.0 82.0L71.0 82.0Q62 82 62.0 73.0L62 56"/><path class="acc" d="M34 46L50 64"/></g></svg></span><span id="plain" hidden></span></h1><p class="en" id="en"></p></div><p id="role">建築設計師</p></div>
+    <div class="intro"><p id="intro" hidden></p><nav id="homecats" aria-label="作品分類"></nav></div>
+  </section>
+
+  <section class="page side" id="p-about" hidden>
+    <div class="panel">
+      <h1 tabindex="-1">關於我</h1>
+      <div class="bio"><div id="photo" hidden></div><p id="bio" class="prose"></p></div>
+      <div class="cols"><div><h2>學歷</h2><ol id="education" class="line"></ol></div><div><h2>經歷</h2><ol id="experience" class="line"></ol></div></div>
+      <button class="cv" id="resume" type="button" hidden>檢視履歷 PDF</button>
+    </div>
+  </section>
+
+  <section class="page side" id="p-awards" hidden>
+    <div class="panel">
+      <h1 tabindex="-1">獲獎及證照</h1>
+      <div class="cols"><div><h2>獲獎</h2><ol id="award" class="line"></ol></div><div><h2>證照</h2><ol id="license" class="line"></ol></div></div>
+    </div>
+  </section>
+
+  <section class="page side" id="p-contact" hidden>
+    <div class="panel">
+      <h1 tabindex="-1">聯絡</h1>
+      <dl id="info"></dl>
+      <form id="form" novalidate>
+        <label for="f-name">姓名</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required>
+        <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+        <label for="f-text">想聊的案子或問題</label><textarea id="f-text" name="text" rows="5" maxlength="4000" required></textarea>
+        <input class="trap" name="website" id="f-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit">送出留言</button><p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<nav class="plan" id="plan" aria-label="主選單">
+  <svg id="me" viewBox="-16 -16 32 32" aria-hidden="true"><path d="M0 0L-8 -14A16 16 0 0 1 8 -14Z"/><circle r="3.4"/></svg>
+</nav>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <button id="v-close" type="button" aria-label="關閉">✕</button>
+  <div class="shots" id="v-shots" tabindex="0"></div>
+  <div class="mark-tile" id="v-mark" aria-hidden="true" hidden></div>
+  <div class="cap"><h2 id="v-title"></h2><p id="v-meta"></p><p id="v-desc" class="prose"></p></div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
